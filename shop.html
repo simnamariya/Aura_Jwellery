@@ -1,0 +1,263 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+    <meta name="viewport"
+    content="width=device-width, initial-scale=1.0">
+
+    <title>Collections</title>
+
+    <link rel="stylesheet" href="index.css">
+
+    <style>
+
+        body{
+            background:#f5f1ee;
+        }
+
+        .page-title{
+
+            text-align:center;
+            font-size:45px;
+            margin-top:40px;
+            margin-bottom:50px;
+            color:#333;
+        }
+
+        .product-container{
+
+            display:flex;
+            justify-content:center;
+            gap:30px;
+            flex-wrap:wrap;
+            padding:20px 50px 80px;
+        }
+
+        .product-card{
+
+            width:300px;
+            background:white;
+            border-radius:20px;
+            padding:20px;
+            text-align:center;
+            box-shadow:0 4px 15px rgba(0,0,0,0.1);
+            transition:0.3s;
+        }
+
+        .product-card:hover{
+
+            transform:translateY(-8px);
+        }
+
+        .product-card img{
+
+            width:100%;
+            height:300px;
+            object-fit:cover;
+            border-radius:15px;
+        }
+
+        .product-card h3{
+
+            margin-top:20px;
+            font-size:28px;
+        }
+
+        .product-card p{
+
+            color:#c7924a;
+            font-size:28px;
+            margin:15px 0;
+        }
+
+        .product-card button{
+
+            background:#c7924a;
+            color:white;
+            border:none;
+            padding:12px 28px;
+            border-radius:30px;
+            font-size:18px;
+            cursor:pointer;
+        }
+
+        .product-card button:hover{
+
+            background:#af7c3e;
+        }
+
+    </style>
+
+</head>
+
+<body>
+
+    <!-- Navbar -->
+
+    <header>
+
+        <nav class="navbar">
+
+            <h1 class="logo">
+                Aura Jewellery
+            </h1>
+
+            <ul class="nav-links">
+
+                <li><a href="index.html">Home</a></li>
+
+                <li><a href="rings.html">Rings</a></li>
+
+                <li><a href="necklace.html">Necklace</a></li>
+
+                <li><a href="earings.html">Earings</a></li>
+
+                <li><a href="cart.html">Cart</a></li>
+
+            </ul>
+
+        </nav>
+
+    </header>
+
+    <!-- Title -->
+
+    <h1 class="page-title">
+        Luxury Jewellery Collection
+    </h1>
+
+    <!-- Products -->
+
+    <div class="product-container">
+
+        <!-- Ring -->
+
+        <div class="product-card">
+
+            <img src="Rhinestone Decor Ring.jpg">
+
+            <h3>Diamond Ring</h3>
+
+            <p>₹2,499</p>
+
+            <button onclick=
+            "addToCart('Diamond Ring',2499)">
+
+                Add To Cart
+
+            </button>
+
+        </div>
+
+        <!-- Necklace -->
+
+         <div class="product-card">
+
+            <img src="royal necklace.jpg">
+
+            <h3>Stone Necklace</h3>
+
+            <p>₹5,799</p>
+
+            <button onclick="addToCart('Stone Necklace',5799)">
+                Add To Cart
+            </button>
+
+        </div>
+
+        <!-- Earrings -->
+
+        <div class="product-card">
+
+            <img src="stoneearings.jpg">
+
+            <h3>Stone Earrings</h3>
+
+            <p>₹2,499</p>
+
+            <button onclick="addToCart('Stone Earrings',2499)">
+                Add To Cart
+            </button>
+
+        </div>
+
+        <!-- Ring -->
+
+        <div class="product-card">
+
+            <img src="luxury ring.jpg" alt="Ring">
+
+            <h3>Luxury Ring</h3>
+
+            <p>₹3,999</p>
+
+            <button onclick="addToCart('Luxury Ring',3999)">
+
+                Add To Cart
+
+            </button>
+
+        </div>
+
+        <!-- Necklace -->
+
+        <div class="product-card">
+
+            <img src="luxury neclace.jpg">
+
+            <h3>Luxury Necklace</h3>
+
+            <p>₹7,499</p>
+
+            <button onclick="addToCart('Luxury Necklace',7499)">
+                Add To Cart
+            </button>
+
+        </div>
+
+        <!-- Earrings -->
+
+        <div class="product-card">
+
+            <img src="ring earings.jpg">
+
+            <h3>Ring Earings</h3>
+
+            <p>₹3,499</p>
+
+            <button onclick="addToCart('Ring Earrings',3499)">
+                Add To Cart
+            </button>
+
+        </div>
+
+    </div>
+
+    <script>
+
+        function addToCart(name,price){
+
+            let cart =
+            JSON.parse(localStorage.getItem("cart"))
+            || [];
+
+            cart.push({
+                name:name,
+                price:price
+            });
+
+            localStorage.setItem(
+                "cart",
+                JSON.stringify(cart)
+            );
+
+            alert(name + " added to cart");
+
+        }
+
+    </script>
+
+</body>
+</html>

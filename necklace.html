@@ -1,0 +1,354 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Necklace Collection</title>
+
+    <link rel="stylesheet" href="index.css">
+
+    <style>
+
+        body{
+            background:#f5f1ee;
+        }
+
+        .page-title{
+
+            text-align:center;
+            font-size:45px;
+            margin-top:40px;
+            margin-bottom:50px;
+            color:#333;
+        }
+
+        .product-container{
+
+            display:flex;
+            justify-content:center;
+            gap:30px;
+            flex-wrap:wrap;
+            padding:20px 50px 80px;
+        }
+
+        .product-card{
+
+            width:300px;
+            background:white;
+            border-radius:20px;
+            padding:20px;
+            text-align:center;
+            box-shadow:0 4px 15px rgba(0,0,0,0.1);
+            transition:0.3s;
+        }
+
+        .product-card:hover{
+
+            transform:translateY(-8px);
+        }
+
+        .product-card img{
+
+            width:100%;
+            height:300px;
+            object-fit:cover;
+            border-radius:15px;
+        }
+
+        .product-card h3{
+
+            margin-top:20px;
+            font-size:28px;
+        }
+
+        .product-card p{
+
+            color:#c7924a;
+            font-size:28px;
+            margin:15px 0;
+        }
+
+        .product-card button{
+
+            background:#c7924a;
+            color:white;
+            border:none;
+            padding:12px 28px;
+            border-radius:30px;
+            font-size:18px;
+            cursor:pointer;
+        }
+
+        .product-card button:hover{
+
+            background:#af7c3e;
+        }
+
+        .cart-btn{
+
+            text-align:center;
+            margin-bottom:60px;
+        }
+
+        .cart-btn button{
+
+            background:black;
+            color:white;
+            border:none;
+            padding:14px 30px;
+            border-radius:30px;
+            font-size:18px;
+        }
+
+    </style>
+
+</head>
+
+<body>
+
+    <!-- Navbar -->
+
+    <header>
+
+        <nav class="navbar">
+
+            <h1 class="logo">Aura Jewellery</h1>
+
+            <ul class="nav-links">
+
+                <li><a href="index.html">Home</a></li>
+
+                <li><a href="ring.html">Rings</a></li>
+
+                <li><a href="necklace.html">Necklace</a></li>
+
+                <li><a href="Earrings.html">Earings</a></li>
+
+                <li><a href="cart.html">Cart</a></li>
+
+                <li><a href="contact.html">Contact</a></li>
+
+            </ul>
+
+        </nav>
+
+    </header>
+
+    <h1 class="page-title">Luxury Necklace Collection</h1>
+
+    <div class="product-container">
+
+        <!-- 1 -->
+        <div class="product-card">
+
+            <img src="diamond neclace.jpg">
+
+            <h3>Diamond Necklace</h3>
+
+            <p>₹5,999</p>
+
+            <button onclick="addToCart('Diamond Necklace',5999)">
+                Add To Cart
+            </button>
+
+        </div>
+
+        <!-- 2 -->
+        <div class="product-card">
+
+            <img src="gold neclace">
+
+            <h3>Gold Necklace</h3>
+
+            <p>₹4,499</p>
+
+            <button onclick="addToCart('Gold Necklace',4499)">
+                Add To Cart
+            </button>
+
+        </div>
+
+        <!-- 3 -->
+        <div class="product-card">
+
+            <img src="pearl neclace.jpg">
+
+            <h3>Pearl Necklace</h3>
+
+            <p>₹6,299</p>
+
+            <button onclick="addToCart('Pearl Necklace',6299)">
+                Add To Cart
+            </button>
+
+        </div>
+
+        <!-- 4 -->
+        <div class="product-card">
+
+            <img src="luxury neclace.jpg">
+
+            <h3>Luxury Necklace</h3>
+
+            <p>₹7,499</p>
+
+            <button onclick="addToCart('Luxury Necklace',7499)">
+                Add To Cart
+            </button>
+
+        </div>
+
+        <!-- 5 -->
+        <div class="product-card">
+
+            <img src="wedding necklace.jpg">
+
+            <h3>Wedding Necklace</h3>
+
+            <p>₹8,999</p>
+
+            <button onclick="addToCart('Wedding Necklace',8999)">
+                Add To Cart
+            </button>
+
+        </div>
+
+        <!-- 6 -->
+        <div class="product-card">
+
+            <img src="stone neclace.jpg">
+
+            <h3>Royal Necklace</h3>
+
+            <p>₹9,499</p>
+
+            <button onclick="addToCart('Royal Necklace',9499)">
+                Add To Cart
+            </button>
+
+        </div>
+
+        <!-- 7 -->
+        <div class="product-card">
+
+            <img src="royal necklace.jpg">
+
+            <h3>Stone Necklace</h3>
+
+            <p>₹5,799</p>
+
+            <button onclick="addToCart('Stone Necklace',5799)">
+                Add To Cart
+            </button>
+
+        </div>
+         <!-- 8-->
+        <div class="product-card">
+
+            <img src="haram  gold.jpg">
+
+            <h3> Haram</h3>
+
+            <p>₹8,500</p>
+
+            <button onclick="addToCart('Haram',8500)">
+                Add To Cart
+            </button>
+
+        </div>
+         <!-- 9 -->
+        <div class="product-card">
+
+            <img src="bridal neckalce.jpg">
+
+            <h3>Bridal Necklace</h3>
+
+            <p>₹9,499</p>
+
+            <button onclick="addToCart('Bridal Necklace',9499)">
+                Add To Cart
+            </button>
+
+        </div>
+         <!-- 10 -->
+        <div class="product-card">
+
+            <img src="antique.jpg">
+
+            <h3>Antique Necklace</h3>
+
+            <p>₹7,499</p>
+
+            <button onclick="addToCart('Antique Necklace',7499)">
+                Add To Cart
+            </button>
+
+        </div>
+         <!-- 11 -->
+        <div class="product-card">
+
+            <img src="pendent necklace.jpg">
+
+            <h3>Pendant Necklace</h3>
+
+            <p>₹5,499</p>
+
+            <button onclick="addToCart('Pendant Necklace',5499)">
+                Add To Cart
+            </button>
+
+        </div>
+        <!-- 12 -->
+        <div class="product-card">
+
+            <img src="chocker necklace.jpg">
+
+            <h3>Chocker Necklace</h3>
+
+            <p>₹5,499</p>
+
+            <button onclick="addToCart('Chocker Necklace',5499)">
+                Add To Cart
+            </button>
+
+        </div>
+
+
+
+
+    </div>
+
+    <div class="cart-btn">
+
+        <a href="cart.html">
+
+            <button>Go To Cart</button>
+
+        </a>
+
+    </div>
+
+    <script>
+
+        function addToCart(name,price){
+
+            let cart = JSON.parse(localStorage.getItem("cart")) || [];
+
+            cart.push({
+                name:name,
+                price:price
+            });
+
+            localStorage.setItem("cart",JSON.stringify(cart));
+
+            alert(name + " added to cart");
+
+        }
+
+    </script>
+
+</body>
+</html>

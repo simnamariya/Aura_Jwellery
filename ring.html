@@ -1,0 +1,352 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Ring Collection</title>
+
+    <link rel="stylesheet" href="index.css">
+
+    <style>
+
+        .page-title{
+
+            text-align:center;
+
+            margin-top:40px;
+            margin-bottom:40px;
+
+            font-size:45px;
+
+            color:#333;
+        }
+
+    </style>
+
+</head>
+
+<body>
+
+
+<!-- Navbar -->
+
+<header>
+
+    <nav class="navbar">
+
+        <h1 class="logo">Aura Jewellery</h1>
+
+        <ul class="nav-links">
+
+            <li><a href="index.html">Home</a></li>
+
+            <li><a href="ring.html">Rings</a></li>
+
+            <li><a href="necklace.html">Necklace</a></li>
+
+            <li><a href="Earrings.html">Earrings</a></li>
+
+            <li><a href="cart.html">Cart</a></li>
+
+
+            <li><a href="contact.html">Contact</a></li>
+
+        </ul>
+
+    </nav>
+
+</header>
+
+
+<!-- Page Heading -->
+
+<h1 class="page-title">
+
+    Ring Collection
+
+</h1>
+
+
+<!-- Product Section -->
+
+<section class="featured">
+
+    <div class="product-container">
+
+
+        <!-- Ring 1 -->
+
+        <div class="product-card">
+
+            <img src="Rhinestone Decor Ring.jpg" alt="Ring">
+
+            <h3>Diamond Ring</h3>
+
+            <p>₹2,499</p>
+
+            <button onclick="addToCart('Diamond Ring',2499)">
+
+                Add To Cart
+
+            </button>
+
+        </div>
+
+
+        <!-- Ring 2 -->
+
+        <div class="product-card">
+
+            <img src="luxury ring.jpg" alt="Ring">
+
+            <h3>Luxury Ring</h3>
+
+            <p>₹3,999</p>
+
+            <button onclick="addToCart('Luxury Ring',3999)">
+
+                Add To Cart
+
+            </button>
+
+        </div>
+
+
+        <!-- Ring 3 -->
+
+        <div class="product-card">
+
+            <img src="gold ring.jpg" alt="Ring">
+
+            <h3>Gold Ring</h3>
+
+            <p>₹4,499</p>
+
+            <button onclick="addToCart('Gold Ring',4499)">
+
+                Add To Cart
+
+            </button>
+
+        </div>
+
+
+        <!-- Ring 4 -->
+
+        <div class="product-card">
+
+            <img src="couple ring.jpg" alt="Ring">
+
+            <h3>Wedding Ring</h3>
+
+            <p>₹5,999</p>
+
+            <button onclick="addToCart('Wedding ring',5999)">
+
+                Add To Cart
+
+            </button>
+
+        </div>
+
+
+        <!-- Ring 5 -->
+
+        <div class="product-card">
+
+            <img src="silver ring.jpg" alt="Ring">
+
+            <h3>Silver Ring</h3>
+
+            <p>₹3,499</p>
+
+            <button onclick="addToCart('Silver Ring',3499)">
+
+                Add To Cart
+
+            </button>
+
+        </div>
+
+
+        <!-- Ring 6 -->
+
+        <div class="product-card">
+
+            <img src="wedding ring.jpg" alt="Ring">
+
+            <h3>Couple Ring</h3>
+
+            <p>₹6,499</p>
+
+            <button onclick="addToCart('Couple Ring',6499)">
+
+                Add To Cart
+
+            </button>
+
+        </div>
+         <!-- Ring 7 -->
+
+        <div class="product-card">
+
+            <img src="ruby ring.jpg" alt="Ring">
+
+            <h3>Ruby Ring</h3>
+
+            <p>₹3,999</p>
+
+            <button onclick="addToCart('Ruby Ring',3999)">
+
+                Add To Cart
+
+            </button>
+
+        </div>
+         <!-- Ring 8 -->
+
+        <div class="product-card">
+
+            <img src="simple ring.jpg" alt="Ring">
+
+            <h3>Simple Ring</h3>
+
+            <p>₹2,999</p>
+
+            <button onclick="addToCart('Simple Ring',2999)">
+
+                Add To Cart
+
+            </button>
+
+        </div>
+         <!-- Ring 9 -->
+
+        <div class="product-card">
+
+            <img src="engagment ring.jpg" alt="Ring">
+
+            <h3>Engagment Ring</h3>
+
+            <p>₹4,999</p>
+
+            <button onclick="addToCart('Engagment Ring',4999)">
+
+                Add To Cart
+
+            </button>
+
+        </div>
+         <!-- Ring 10 -->
+
+        <div class="product-card">
+
+            <img src="adjustable ring.jpg" alt="Ring">
+
+            <h3>Adjustable  Ring</h3>
+
+            <p>₹2,499</p>
+
+            <button onclick="addToCart('Adjustable Ring',2499)">
+
+                Add To Cart
+
+            </button>
+
+        </div>
+         <!-- Ring 11 -->
+
+        <div class="product-card">
+
+            <img src="minimal ring.jpg" alt="Ring">
+
+            <h3>Minimal Ring</h3>
+
+            <p>₹1,499</p>
+
+            <button onclick="addToCart('Minimal',1499)">
+
+                Add To Cart
+
+            </button>
+
+        </div>
+         <!-- Ring 12 -->
+
+        <div class="product-card">
+
+            <img src="butterfly ring.jpg" alt="Ring">
+
+            <h3>Butterfly Ring</h3>
+
+            <p>₹1,999</p>
+
+            <button onclick="addToCart('Butterfly',1999)">
+
+                Add To Cart
+
+            </button>
+
+        </div>
+        
+
+    </div>
+
+</section>
+
+
+<!-- Cart Button -->
+
+<div style="text-align:center; margin-bottom:50px;">
+
+    <a href="cart.html">
+
+        <button style="
+            padding:15px 35px;
+            background:black;
+            color:white;
+            border:none;
+            border-radius:30px;
+            font-size:18px;
+            cursor:pointer;
+        ">
+
+            Go To Cart
+
+        </button>
+
+    </a>
+
+</div>
+
+
+<!-- JavaScript -->
+
+<script>
+
+function addToCart(name,price){
+
+    let cart = JSON.parse(localStorage.getItem("cart")) || [];
+
+    cart.push({
+
+        name:name,
+        price:price
+
+    });
+
+    localStorage.setItem("cart",JSON.stringify(cart));
+
+    alert(name + " added to cart");
+
+}
+
+</script>
+
+
+</body>
+</html>

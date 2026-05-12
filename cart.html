@@ -1,0 +1,295 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Shopping Cart</title>
+
+    <link rel="stylesheet" href="index.css">
+
+    <style>
+
+        body{
+            background:#f5f1ee;
+            font-family:Arial, sans-serif;
+        }
+
+        /* Page Title */
+
+        .cart-title{
+
+            text-align:center;
+            font-size:45px;
+            margin-top:40px;
+            margin-bottom:40px;
+            color:#333;
+        }
+
+        /* Cart Container */
+
+        .cart-container{
+
+            width:90%;
+            max-width:1000px;
+            margin:auto;
+            margin-bottom:50px;
+        }
+
+        /* Cart Item */
+
+        .cart-item{
+
+            background:white;
+
+            display:flex;
+            justify-content:space-between;
+            align-items:center;
+
+            padding:20px;
+
+            margin-bottom:20px;
+
+            border-radius:20px;
+
+            box-shadow:0 4px 15px rgba(0,0,0,0.1);
+        }
+
+        .cart-item h3{
+
+            font-size:24px;
+            color:#333;
+        }
+
+        .cart-item p{
+
+            font-size:22px;
+            color:#c7924a;
+        }
+
+        /* Remove Button */
+
+        .remove-btn{
+
+            background:red;
+            color:white;
+            border:none;
+            padding:10px 20px;
+            border-radius:25px;
+            cursor:pointer;
+            font-size:16px;
+        }
+
+        .remove-btn:hover{
+
+            background:darkred;
+        }
+
+        /* Total */
+
+        .total-section{
+
+            text-align:center;
+            margin-bottom:40px;
+        }
+
+        .total-section h2{
+
+            font-size:35px;
+            color:#222;
+        }
+
+        /* Buttons */
+
+        .buttons{
+
+            text-align:center;
+            margin-bottom:60px;
+        }
+
+        .buttons button{
+
+            background:#c7924a;
+            color:white;
+            border:none;
+            padding:14px 30px;
+            border-radius:30px;
+            font-size:18px;
+            cursor:pointer;
+            margin:10px;
+        }
+
+        .buttons button:hover{
+
+            background:#af7c3e;
+        }
+
+        /* Empty Cart */
+
+        .empty{
+
+            text-align:center;
+            font-size:28px;
+            color:#777;
+            margin-top:100px;
+        }
+
+    </style>
+
+</head>
+
+<body>
+
+    <!-- Navbar -->
+
+    <header>
+
+        <nav class="navbar">
+
+            <h1 class="logo">Aura Jewellery</h1>
+
+            <ul class="nav-links">
+
+                <li><a href="index.html">Home</a></li>
+
+                <li><a href="ring.html">Rings</a></li>
+
+                <li><a href="necklace.html">Necklace</a></li>
+
+                <li><a href="Earrings.html">Earings</a></li>
+
+                <li><a href="cart.html">Cart</a></li>
+
+                <li><a href="contact.html">Contact</a></li>
+
+                
+
+            </ul>
+
+        </nav>
+
+    </header>
+
+    <!-- Title -->
+
+    <h1 class="cart-title">Your Shopping Cart</h1>
+
+    <!-- Cart Items -->
+
+    <div class="cart-container" id="cart-container">
+
+    </div>
+
+    <!-- Total -->
+
+    <div class="total-section">
+
+        <h2 id="total-price">
+            Total : ₹0
+        </h2>
+
+    </div>
+
+    <!-- Buttons -->
+
+    <div class="buttons">
+
+        <button onclick="clearCart()">
+            Clear Cart
+        </button>
+
+        <button>
+            Checkout
+        </button>
+
+    </div>
+
+    <script>
+
+        let cart = JSON.parse(localStorage.getItem("cart")) || [];
+
+        let cartContainer =
+        document.getElementById("cart-container");
+
+        let total = 0;
+
+        // If cart empty
+
+        if(cart.length === 0){
+
+            cartContainer.innerHTML =
+
+            `<div class="empty">
+                Your cart is empty
+            </div>`;
+        }
+
+        // Display products
+
+        cart.forEach((item,index) => {
+
+            total += item.price;
+
+            cartContainer.innerHTML += `
+
+                <div class="cart-item">
+
+                    <div>
+
+                        <h3>${item.name}</h3>
+
+                        <p>₹${item.price}</p>
+
+                    </div>
+
+                    <button class="remove-btn"
+                    onclick="removeItem(${index})">
+
+                        Remove
+
+                    </button>
+
+                </div>
+
+            `;
+
+        });
+
+        // Total Price
+
+        document.getElementById("total-price")
+        .innerHTML =
+
+        "Total : ₹" + total;
+
+        // Remove Product
+
+        function removeItem(index){
+
+            cart.splice(index,1);
+
+            localStorage.setItem(
+                "cart",
+                JSON.stringify(cart)
+            );
+
+            location.reload();
+
+        }
+
+        // Clear Cart
+
+        function clearCart(){
+
+            localStorage.removeItem("cart");
+
+            location.reload();
+
+        }
+
+    </script>
+
+</body>
+</html>

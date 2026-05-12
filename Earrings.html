@@ -1,0 +1,352 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Earings Collection</title>
+
+    <link rel="stylesheet" href="index.css">
+
+    <style>
+
+        body{
+            background:#f5f1ee;
+        }
+
+        .page-title{
+
+            text-align:center;
+            font-size:45px;
+            margin-top:40px;
+            margin-bottom:50px;
+            color:#333;
+        }
+
+        .product-container{
+
+            display:flex;
+            justify-content:center;
+            gap:30px;
+            flex-wrap:wrap;
+            padding:20px 50px 80px;
+        }
+
+        .product-card{
+
+            width:300px;
+            background:white;
+            border-radius:20px;
+            padding:20px;
+            text-align:center;
+            box-shadow:0 4px 15px rgba(0,0,0,0.1);
+            transition:0.3s;
+        }
+
+        .product-card:hover{
+
+            transform:translateY(-8px);
+        }
+
+        .product-card img{
+
+            width:100%;
+            height:300px;
+            object-fit:cover;
+            border-radius:15px;
+        }
+
+        .product-card h3{
+
+            margin-top:20px;
+            font-size:28px;
+        }
+
+        .product-card p{
+
+            color:#c7924a;
+            font-size:28px;
+            margin:15px 0;
+        }
+
+        .product-card button{
+
+            background:#c7924a;
+            color:white;
+            border:none;
+            padding:12px 28px;
+            border-radius:30px;
+            font-size:18px;
+            cursor:pointer;
+        }
+
+        .product-card button:hover{
+
+            background:#af7c3e;
+        }
+
+        .cart-btn{
+
+            text-align:center;
+            margin-bottom:60px;
+        }
+
+        .cart-btn button{
+
+            background:black;
+            color:white;
+            border:none;
+            padding:14px 30px;
+            border-radius:30px;
+            font-size:18px;
+        }
+
+    </style>
+
+</head>
+
+<body>
+
+    <!-- Navbar -->
+
+    <header>
+
+        <nav class="navbar">
+
+            <h1 class="logo">Aura Jewellery</h1>
+
+            <ul class="nav-links">
+
+                <li><a href="index.html">Home</a></li>
+
+                <li><a href="ring.html">Rings</a></li>
+
+                <li><a href="necklace.html">Necklace</a></li>
+
+                <li><a href="Earrings.html">Earings</a></li>
+
+                <li><a href="cart.html">Cart</a></li>
+
+                <li><a href="contact.html">Contact</a></li>
+
+            </ul>
+
+        </nav>
+
+    </header>
+
+    <h1 class="page-title">Pearl Earings Collection</h1>
+
+    <div class="product-container">
+
+        <!-- 1 -->
+        <div class="product-card">
+
+            <img src="pearlearings.jpg">
+
+            <h3>Pearl Earrings</h3>
+
+            <p>₹1,999</p>
+
+            <button onclick="addToCart('Pearl Earrings',1999)">
+                Add To Cart
+            </button>
+
+        </div>
+
+        <!-- 2 -->
+        <div class="product-card">
+
+            <img src="diamond earings.jpg">
+
+            <h3>Diamond Earrings</h3>
+
+            <p>₹2,999</p>
+
+            <button onclick="addToCart('Diamond Earrings',2999)">
+                Add To Cart
+            </button>
+
+        </div>
+
+        <!-- 3 -->
+        <div class="product-card">
+
+            <img src="goldearings.jpg">
+
+            <h3>Gold Earrings</h3>
+
+            <p>₹3,499</p>
+
+            <button onclick="addToCart('Gold Earrings',3499)">
+                Add To Cart
+            </button>
+
+        </div>
+
+        <!-- 4 -->
+        <div class="product-card">
+
+            <img src="luxuryimages.jpg">
+
+            <h3>Luxury Earrings</h3>
+
+            <p>₹4,999</p>
+
+            <button onclick="addToCart('Luxury Earrings',4999)">
+                Add To Cart
+            </button>
+
+        </div>
+
+        <!-- 5 -->
+        <div class="product-card">
+
+            <img src="weddingearing.jpg">
+
+            <h3>Wedding Earrings</h3>
+
+            <p>₹5,299</p>
+
+            <button onclick="addToCart('Wedding Earrings',5299)">
+                Add To Cart
+            </button>
+
+        </div>
+
+        <!-- 6 -->
+        <div class="product-card">
+
+            <img src="stoneearings.jpg">
+
+            <h3>Stone Earrings</h3>
+
+            <p>₹2,499</p>
+
+            <button onclick="addToCart('Stone Earrings',2499)">
+                Add To Cart
+            </button>
+
+        </div>
+
+        <!-- 7 -->
+        <div class="product-card">
+
+            <img src="royalimages.jpg">
+
+            <h3>Royal Earrings</h3>
+
+            <p>₹6,999</p>
+
+            <button onclick="addToCart('Royal Earrings',6999)">
+                Add To Cart
+            </button>
+
+        </div>
+        <!-- 8 -->
+        <div class="product-card">
+
+            <img src="Golden bows earings.jpg">
+
+            <h3>Golden Bow Earings</h3>
+
+            <p>₹2,499</p>
+
+            <button onclick="addToCart('Golden bows Earings',2499)">
+                Add To Cart
+            </button>
+
+        </div>
+        <!-- 9 -->
+        <div class="product-card">
+
+            <img src="ring earings.jpg">
+
+            <h3>Ring Earings</h3>
+
+            <p>₹3,499</p>
+
+            <button onclick="addToCart('Ring Earrings',3499)">
+                Add To Cart
+            </button>
+
+        </div>
+        <!-- 10 -->
+        <div class="product-card">
+
+            <img src="thread earings.jpg">
+
+            <h3>Thread Earings</h3>
+
+            <p>₹1,299</p>
+
+            <button onclick="addToCart('Thread Earrings',1299)">
+                Add To Cart
+            </button>
+
+        </div>
+        <!-- 11 -->
+        <div class="product-card">
+
+            <img src="Stud earings.jpg">
+
+            <h3>stud Earings</h3>
+
+            <p>₹1,699</p>
+
+            <button onclick="addToCart('Stud Earrings',1699)">
+                Add To Cart
+            </button>
+
+        </div>
+         <!-- 12 -->
+        <div class="product-card">
+
+            <img src="Second stud earings.jpg">
+
+            <h3>second stud Earings</h3>
+
+            <p>₹1,199</p>
+
+            <button onclick="addToCart('Second Stud Earrings',1199)">
+                Add To Cart
+            </button>
+
+        </div>
+
+
+    </div>
+
+    <div class="cart-btn">
+
+        <a href="cart.html">
+
+            <button>Go To Cart</button>
+
+        </a>
+
+    </div>
+
+    <script>
+
+        function addToCart(name,price){
+
+            let cart = JSON.parse(localStorage.getItem("cart")) || [];
+
+            cart.push({
+                name:name,
+                price:price
+            });
+
+            localStorage.setItem("cart",JSON.stringify(cart));
+
+            alert(name + " added to cart");
+
+        }
+
+    </script>
+
+</body>
+</html>
