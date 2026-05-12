@@ -11,6 +11,7 @@
 /* Product Image */
 .product-image img{
     width: 400px;
+    max-width: 100%;
     border-radius: 20px;
     box-shadow: 0 5px 20px rgba(0,0,0,0.1);
 }
@@ -59,6 +60,11 @@
 /* Responsive */
 @media(max-width: 768px){
 
+    .product-page{
+        gap: 28px;
+        padding: 55px 16px;
+    }
+
     .product-image img{
         width: 100%;
     }
@@ -69,5 +75,10 @@
 
     .product-details h2{
         font-size: 30px;
+    }
+
+    .product-details button{
+        width: 100%;
+        max-width: 240px;
     }
 }
